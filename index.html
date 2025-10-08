@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivangi Suman - Scientific Writer & Researcher</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind Configuration for Professional Colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'accent-rose': '#e57373', /* Professional Muted Rose */
+                        'charcoal': '#2c3e50', 
+                        'contact-bg': '#4a148c', /* Professional Deep Plum/Violet */
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Styles for Hero Gradient and Readability */
+        .hero-gradient {
+            /* Light Rose to Muted Violet Gradient */
+            background: linear-gradient(135deg, #fbcfe8 0%, #a855f7 100%); 
+        }
+        .section-header {
+            border-bottom: 2px solid #e57373; /* Accent Rose */
+        }
+        .list-disc-rose li::marker {
+            color: #e57373; /* Accent Rose */
+        }
+        /* Custom Styles for Experience Cards */
+        .experience-card {
+            transition: all 0.3s ease-in-out;
+            border-left: 5px solid #e5e7eb; 
+            position: relative;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* Added shadow */
+        }
+        .experience-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+            border-left: 5px solid #e57373; /* Accent Rose on hover */
+        }
+        /* Custom Styles for Education Cards */
+        .education-card {
+            transition: all 0.3s ease-in-out;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06); /* Added shadow */
+        }
+        .education-card:hover {
+            border-color: #e57373; /* Accent Rose */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transform: translateY(-1px);
+        }
+        .degree-icon {
+            color: #e57373; /* Accent Rose */
+        }
+        /* Custom Styles for Core Competency Cards - IMPROVED VISIBILITY */
+        .industry-card {
+            transition: all 0.3s ease-in-out;
+            border: 1px solid #4a148c; /* Deep Plum Border */
+            border-radius: 8px;
+            padding: 20px;
+            text-align: left;
+            background-color: #fff1f2; /* Light Rose Background */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Stronger shadow */
+        }
+        .industry-card:hover {
+            box-shadow: 0 4px 10px rgba(74, 20, 140, 0.4); /* Deeper Plum Shadow on hover */
+            transform: translateY(-2px);
+        }
+        /* Specific styling for the competency backgrounds */
+        .competency-title {
+            background-color: #e57373; /* Accent Rose */
+            color: #2c3e50;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            font-weight: 600;
+        }
+        /* Skill Tags */
+        .skill-tag {
+             background-color: #e57373; /* Accent Rose */
+             color: white;
+        }
+        /* New Style for Contact Buttons in Hero Section */
+        .hero-contact-button {
+            border: 2px solid white;
+            color: white;
+            background-color: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .hero-contact-button:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    
+    <!-- FIXED NAVIGATION BAR -->
+    <nav class="sticky top-0 z-20 bg-white bg-opacity-10 backdrop-blur-sm shadow-md py-4 transition duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <!-- Logo/Name -->
+            <a href="#hero-section" class="text-xl font-bold text-white md:text-charcoal transition duration-300 hover:text-accent-rose">
+                Shivangi Suman
+            </a>
+            <!-- Navigation Links -->
+            <div class="hidden md:flex space-x-6 text-white md:text-charcoal font-medium">
+                <a href="#about" class="hover:text-accent-rose transition duration-150">About</a>
+                <a href="#experience" class="hover:text-accent-rose transition duration-150">Experience</a>
+                <a href="#education" class="hover:text-accent-rose transition duration-150">Education</a>
+                <a href="#publications" class="hover:text-accent-rose transition duration-150">Publications</a>
+                <a href="#contact" class="hover:text-accent-rose transition duration-150">Contact</a> 
+            </div>
+        </div>
+    </nav>
+    
+    <!-- FULL-WIDTH HERO SECTION (Front Page) -->
+    <header id="hero-section" class="hero-gradient pt-24 pb-40 text-center text-white relative">
+        
+        <div class="max-w-7xl mx-auto px-4">
+            <!-- Main Title (Stronger Shadow for visibility) -->
+            <h1 class="text-5xl sm:text-7xl font-extrabold mb-4 drop-shadow-[0_4px_6px_rgba(0,0,0,0.3)]">
+                Shivangi Suman
+            </h1>
+            <!-- Role/Title -->
+            <p class="text-xl sm:text-2xl font-medium mb-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.2)]">
+                Scientific Writer & Communicator | Biotech Research @ Flavin Labs
+            </p>
+            <!-- Tagline -->
+            <p class="text-base sm:text-xl italic font-light mb-10 text-rose-100 drop-shadow-sm">
+                Biomedical Sciences Graduate | Open to Freelance Writing & Collaboration
+            </p>
+
+            <!-- Contact Buttons (New visible style) -->
+            <div class="flex justify-center space-x-4">
+                <a href="https://linkedin.com/in/shivangi-suman-635749222" target="_blank" class="hero-contact-button font-semibold py-2 px-6 rounded-lg shadow-lg">
+                    LinkedIn
+                </a>
+                <a href="[WHATSAPP_LINK_HERE]" target="_blank" class="hero-contact-button font-semibold py-2 px-6 rounded-lg shadow-lg">
+                    WhatsApp
+                </a>
+                <a href="mailto:shivangisumanmfp@gmail.com" class="hero-contact-button font-semibold py-2 px-6 rounded-lg shadow-lg">
+                    Email
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT SECTIONS -->
+    <div class="max-w-7xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden p-6 md:p-10 lg:p-12 -mt-24 relative z-10 mb-10">
+        
+        <!-- ABOUT SECTION -->
+        <section id="about" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">About</h2>
+            <div class="space-y-4 text-gray-800"> <!-- Darker text for better contrast -->
+                <p>Biomedical Sciences graduate with research experience at Flavin Labs Pvt. Ltd., specializing in <strong>microbiology, nanotechnology, and molecular biology</strong>. Highly skilled in research methodology, data analysis, and scientific collaboration.</p>
+                <p>Alongside lab work, I bring expertise in <strong>scientific writing, comprehensive literature review, and editing</strong>—helping transform complex data into clear, impactful manuscripts and articles. Combining practical lab experience with writing proficiency, I contribute both as a dedicated researcher and as a freelance science writer.</p>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION - ATTRACTIVE CARD LAYOUT -->
+        <section id="experience" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">Experience</h2>
+            
+            <div class="space-y-6">
+                
+                <!-- Flavin Labs (Assumed Role/Dates) -->
+                <div class="experience-card p-6 bg-white rounded-lg">
+                    <h3 class="text-xl font-bold text-charcoal">Junior Research Associate & Scientific Communicator</h3>
+                    <p class="text-lg italic text-gray-600">Flavin Labs · July 2023 - Present</p>
+                    <p class="text-sm text-gray-500 mb-3">Lucknow, Uttar Pradesh, India</p>
+                    <ul class="list-disc ml-5 space-y-2 text-gray-800 list-disc-rose">
+                        <li><strong>Research Focus</strong>: Applied expertise in microbiology, nanotechnology, and molecular biology to execute biotech projects.</li>
+                        <li><strong>Scientific Writing</strong>: Produced high-quality technical reviews, manuscripts, and articles, translating complex research data into accessible content.</li>
+                        <li><strong>Analysis & Methodology</strong>: Developed proficiency in research methodology, data analysis, and technical communication required for scientific collaboration.</li>
+                        <li><strong>Quality Control</strong>: Performed proofreading and editing for technical papers to ensure accuracy and scientific integrity.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION - ATTRACTIVE CARDS -->
+        <section id="education" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">Education</h2>
+            
+            <div class="space-y-6">
+                
+                <!-- Graduation - Bundelkhand University -->
+                <div class="education-card flex items-start space-x-4">
+                    <div class="text-3xl degree-icon pt-1">&#127891;</div> 
+                    <div>
+                        <h3 class="text-lg font-bold text-charcoal">Graduation, Biomedical Sciences</h3>
+                        <p class="text-base italic text-gray-600">Bundelkhand University, Jhansi</p>
+                        <p class="text-sm text-gray-500">Graduated: July 2023</p>
+                        <ul class="list-disc ml-5 space-y-1 text-gray-800 text-sm mt-2 list-disc-rose">
+                            <li>Strong theoretical foundation in molecular biology, microbiology, and biotechnology.</li>
+                            <li>Enhanced practical skills through research-oriented training and lab experience.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- 12th - Resonance International School -->
+                <div class="education-card flex items-start space-x-4">
+                    <div class="text-3xl degree-icon pt-1">&#127891;</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-charcoal">12th Standard</h3>
+                        <p class="text-base italic text-gray-600">Resonance International School</p>
+                        <p class="text-sm text-gray-500">May 2019</p>
+                    </div>
+                </div>
+
+                <!-- 10th - Prabhat Tara School -->
+                <div class="education-card flex items-start space-x-4">
+                    <div class="text-3xl degree-icon pt-1">&#127891;</div>
+                    <div>
+                        <h3 class="text-lg font-bold text-charcoal">10th Standard</h3>
+                        <p class="text-base italic text-gray-600">Prabhat Tara School - India</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CORE COMPETENCIES SECTION -->
+        <section id="industry-focus" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">Core Competencies</h2>
+            
+            <div class="grid sm:grid-cols-2 gap-4">
+                
+                <!-- Competency Card 1 -->
+                <div class="industry-card">
+                    <h4 class="text-lg font-semibold text-charcoal mb-2">
+                        <span class="competency-title">Scientific Content Creation</span>
+                    </h4>
+                    <p class="text-sm text-gray-800">Manuscript Development & Technical Editing</p>
+                </div>
+                
+                <!-- Competency Card 2 -->
+                <div class="industry-card">
+                    <h4 class="text-lg font-semibold text-charcoal mb-2">
+                        <span class="competency-title">Biotech Research & Analysis</span>
+                    </h4>
+                    <p class="text-sm text-gray-800">Microbiology, Nanotechnology, & Molecular Biology</p>
+                </div>
+                
+                <!-- Competency Card 3 -->
+                <div class="industry-card">
+                    <h4 class="text-lg font-semibold text-charcoal mb-2">
+                        <span class="competency-title">Analytical Techniques</span>
+                    </h4>
+                    <p class="text-sm text-gray-800">NMR, XRD, ELISA, & Data Interpretation</p>
+                </div>
+
+                <!-- Competency Card 4 -->
+                <div class="industry-card">
+                    <h4 class="text-lg font-semibold text-charcoal mb-2">
+                        <span class="competency-title">Freelance Science Writing</span>
+                    </h4>
+                    <p class="text-sm text-gray-800">Literature Review & Science Communication</p>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION - REARRANGED -->
+        <section id="skills" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">Skills</h2>
+            
+            <!-- Category: Scientific Communication & Writing -->
+            <h3 class="text-lg font-semibold text-charcoal mb-3 mt-6">Scientific Communication & Writing</h3>
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Scientific Writing</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Literature Reviews</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Proofreading</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Editing</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Academic Journals</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Writing</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Creative Ideation</span>
+            </div>
+            
+            <!-- Category: Core Research & Analysis -->
+            <h3 class="text-lg font-semibold text-charcoal mb-3 mt-6">Core Research & Analysis</h3>
+            <div class="flex flex-wrap gap-3 mb-6">
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Biotechnology</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Research Methodology</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Data Analysis</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Analytical Skills</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Research Skills</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Research Collaboration</span>
+            </div>
+
+            <!-- Category: Technical Tools & Techniques -->
+            <h3 class="text-lg font-semibold text-charcoal mb-3 mt-6">Technical Tools & Techniques</h3>
+            <div class="flex flex-wrap gap-3">
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Biomedical Techniques</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">NMR Spectroscopy</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">X-ray Diffraction Analysis</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">ELISA</span>
+                <span class="skill-tag font-medium px-4 py-1.5 rounded-full shadow-sm">Artificial Intelligence (AI)</span>
+            </div>
+        </section>
+        
+        <!-- PUBLICATIONS SECTION -->
+        <section id="publications" class="mb-10">
+            <h2 class="text-2xl font-bold text-charcoal pb-2 mb-6 section-header">Publications</h2>
+            <div class="space-y-4">
+                
+                <!-- Publication 1 -->
+                <div class="border-l-4 border-accent-rose pl-4">
+                    <p class="font-semibold text-gray-800">Technical review on different metal nanoparticles and their formulations on growth, agronomic and economic traits of crop plants</p>
+                    <p class="text-sm text-gray-600 italic">Frontiers · Jul 28, 2025</p>
+                    <p class="text-sm text-gray-800 mt-1">Co-authored a technical review on the applications of metal nanoparticles (Zn, Fe, Cu, Ag, Ca, Ti, Au, Se) in sustainable agriculture, highlighting their role in improving crop yield, nutrient uptake, and stress tolerance.</p>
+                </div>
+                
+                <!-- Publication 2 -->
+                <div class="border-l-4 border-accent-rose pl-4">
+                    <p class="font-semibold text-gray-800">Graphene and its Derivatives: Synthesis, Applications, and Environmental Perspectives</p>
+                    <p class="text-sm text-gray-600 italic">Journal of Advanced Research in Production and Industrial Engineering · Nov 25, 2024</p>
+                    <p class="text-sm text-gray-800 mt-1">This review explores the synthesis methods, environmental impact, and diverse applications of graphene in electronics and other fields.</p>
+                </div>
+            </div>
+        </section>
+    </div> <!-- Closing the max-w-7xl container -->
+
+    <!-- FULL-WIDTH CONTACT / KEEP IN TOUCH SECTION -->
+    <section id="contact" class="bg-contact-bg py-20 px-4 text-center text-white">
+        <div class="max-w-xl mx-auto">
+            <h2 class="text-4xl font-extrabold mb-4">Get In Touch</h2>
+            <div class="h-1 w-16 bg-accent-rose mx-auto mb-10 rounded-full"></div>
+
+            <p class="text-lg font-light mb-8 opacity-90">
+                I'm always open to discussing freelance writing, research collaborations, or new biotech projects.
+            </p>
+
+            <p class="text-xl font-semibold mb-3">
+                Email: <span class="font-normal">shivangisumanmfp@gmail.com</span>
+            </p>
+            <p class="text-xl font-semibold mb-12">
+                Location: <span class="font-normal">Lucknow, Uttar Pradesh, India</span>
+            </p>
+
+            <a href="[WHATSAPP_LINK_HERE]" target="_blank" class="inline-block bg-accent-rose hover:opacity-90 text-charcoal font-bold py-3 px-10 rounded-lg transition duration-300 shadow-xl text-lg">
+                Say Hello
+            </a>
+        </div>
+    </section>
+
+</body>
+</html>
